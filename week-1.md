@@ -18,5 +18,16 @@ What does their website provide now for children?
 <img width="1198" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/1ad47194-bbcd-4f4f-b2d0-8586d1ad5603">
 
 - Possibility to visit patient/child
+<img width="938" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/60ccc34b-b8ec-4e1e-b9b5-a760b71427ec">
+
 - Clownesk poppentheater for classes or schools
-- Page to donate
+<img width="1188" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/e4b57a3b-9305-4ffa-9480-1f7073eeeac1">
+
+
+Extras : Donate page + contact page
+
+<img width="1227" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/fe89558b-3339-49d9-9ced-28bc0762ab61">
+<img width="1233" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/6deac4c4-3804-406d-ba46-339bb77490ac">
+
+
+
