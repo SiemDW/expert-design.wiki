@@ -5,7 +5,7 @@ My schedule for this week :
 
 I started this week with the research about the non-profit organisation and their website.
 
-What does their website provide now for children?
+**What does their website provide now for children?**
 
 - Clownblogs, blogs about the clown visits/adventures(images, videos + text) 
 <img width="1226" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/54ee4d35-4265-4d56-9f72-e3852684e957">
