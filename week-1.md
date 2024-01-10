@@ -1,11 +1,21 @@
 My schedule for this week : 
 
+
+
+
+
+
+
 <img width="757" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/fea7df80-003f-4170-b9e3-f8c635601feb">
 
 
 I started this week with the research about the non-profit organisation and their website.
 
+***
+>
 **What does their website provide now for children?**
+
+***
 
 - Clownblogs, blogs about the clown visits/adventures(images, videos + text) 
 <img width="1226" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/54ee4d35-4265-4d56-9f72-e3852684e957">
@@ -35,8 +45,3 @@ I started this week with the research about the non-profit organisation and thei
 Extras : Donate page + contact page
 <img width="1524" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/a6d7c5bf-d053-4509-804e-a997a46567b3">
 <img width="1676" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/9ac5680c-fec4-4ad0-ae6d-9e7298843d4d">
-
-
-
-
-
