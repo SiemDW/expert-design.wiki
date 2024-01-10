@@ -25,20 +25,34 @@ I started this week with the research about the non-profit organisation and thei
 
 
 - Possibility to video call with patient/child
+
 <img width="1198" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/1ad47194-bbcd-4f4f-b2d0-8586d1ad5603"> &nbsp;
 
 
 
+
 - Possibility to visit patient/child
+
 <img width="938" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/60ccc34b-b8ec-4e1e-b9b5-a760b71427ec"> &nbsp;
 
 
 
 - Clownesk poppentheater for classes or schools
+
 <img width="1188" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/e4b57a3b-9305-4ffa-9480-1f7073eeeac1"> &nbsp;
 
 
 
 Extras : Donate page + contact page
+
 <img width="1524" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/a6d7c5bf-d053-4509-804e-a997a46567b3"> &nbsp;
-<img width="1676" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/9ac5680c-fec4-4ad0-ae6d-9e7298843d4d">
+<img width="1676" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/9ac5680c-fec4-4ad0-ae6d-9e7298843d4d">&nbsp;
+
+## Research Designing for Kids
+
+I did desk research about designing for kids.&nbsp;
+First article : **"Designing for kids = Cognitive Considerations"**&nbsp;
+Article summary : Children’s cognitive skills are still developing, so their reasoning abilities are weaker than those of adults. To help them successfully use an interface, designs should display clear, specific instructions, leveraging kids’ mental models and prior knowledge.
+
+
+
