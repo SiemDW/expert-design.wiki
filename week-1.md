@@ -3,9 +3,9 @@ My schedule for this week :
 
 <img width="757" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/fea7df80-003f-4170-b9e3-f8c635601feb">
 
-<pre>
+
 I started this week with the research about the non-profit organisation and their website.
-<pre>
+
 ***
 >
 **What does their website provide now for children?**
