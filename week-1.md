@@ -11,21 +11,28 @@ What does their website provide now for children?
 <img width="1226" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/54ee4d35-4265-4d56-9f72-e3852684e957">
 
 
+
 - Episodes : videos about clown visits (individuals and classes)
 <img width="1236" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/ff0f436a-72d3-4521-bc6e-135b36ab5c14">
+
+
 
 - Possibility to video call with patient/child
 <img width="1198" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/1ad47194-bbcd-4f4f-b2d0-8586d1ad5603">
 
+
+
 - Possibility to visit patient/child
 <img width="938" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/60ccc34b-b8ec-4e1e-b9b5-a760b71427ec">
+
+
 
 - Clownesk poppentheater for classes or schools
 <img width="1188" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/e4b57a3b-9305-4ffa-9480-1f7073eeeac1">
 
 
-Extras : Donate page + contact page
 
+Extras : Donate page + contact page
 <img width="1524" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/a6d7c5bf-d053-4509-804e-a997a46567b3">
 <img width="1676" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/9ac5680c-fec4-4ad0-ae6d-9e7298843d4d">
 
