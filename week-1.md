@@ -26,8 +26,10 @@ What does their website provide now for children?
 
 Extras : Donate page + contact page
 
-<img width="1227" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/fe89558b-3339-49d9-9ced-28bc0762ab61">
-<img width="1233" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/6deac4c4-3804-406d-ba46-339bb77490ac">
+<img width="1524" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/a6d7c5bf-d053-4509-804e-a997a46567b3">
+<img width="1676" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/9ac5680c-fec4-4ad0-ae6d-9e7298843d4d">
+
+
 
 
 
