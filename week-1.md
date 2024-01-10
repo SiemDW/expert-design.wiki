@@ -57,9 +57,13 @@ Article summary: Children’s cognitive skills are still developing, so their re
 
 <img width="1264" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/b46bb3c8-ca98-43e2-9eeb-7ee64da1a37b">
 
-**article link: [https://www.nngroup.com/articles/kids-cognition](https://www.nngroup.com/articles/kids-cognition)/**
+**article link: [https://www.nngroup.com/articles/kids-cognition](https://www.nngroup.com/articles/kids-cognition)/** &nbsp;
 
-Second article : **8 things to consider when designing for children**.  
+Second article : **8 things to consider when designing for children**.   
+
+<img width="527" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/780be942-d609-49a5-84f2-580764d6e18d">
+<img width="521" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/36e76f93-0b7c-491b-8770-290ed1a23946">
+
 
 
 
