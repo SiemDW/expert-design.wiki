@@ -51,7 +51,7 @@ Extras : Donate page + contact page
 ## Research Designing for Kids
 
 I did desk research about designing for kids.  
-First article : **Designing for kids = Cognitive Considerations**.  
+###  First article : **Designing for kids : Cognitive Considerations**.  
 Article summary: Children’s cognitive skills are still developing, so their reasoning abilities are weaker than those of adults. To help them successfully use an interface, designs should display clear, specific instructions, leveraging kids’ mental models and prior knowledge.&nbsp;
 
 
@@ -59,7 +59,7 @@ Article summary: Children’s cognitive skills are still developing, so their re
 
 **article link: [https://www.nngroup.com/articles/kids-cognition](https://www.nngroup.com/articles/kids-cognition)/** &nbsp;
 
-Second article : **8 things to consider when designing for children**.   
+###  Second article : **8 things to consider when designing for children**.   
 
 <img width="984" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/8c1055f6-69fe-49e3-99e1-6abd652b5ba8">
 
