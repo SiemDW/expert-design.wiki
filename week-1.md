@@ -69,7 +69,7 @@ Article summary: Children’s cognitive skills are still developing, so their re
 
 Upon comparing the established design guidelines with the current website of my non-profit organization, "Het Clownhuis," I identified certain painpoints.
 
-<img width="693" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/fb6bad5d-7e0f-444e-bf35-707ed4b7324c">
+<img width="662" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/4f5c123f-3615-409c-a02f-c65834615565">
 
 
 
