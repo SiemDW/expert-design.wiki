@@ -72,6 +72,9 @@ Upon comparing the established design guidelines with the current website of my 
 <img width="662" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/4f5c123f-3615-409c-a02f-c65834615565">
 
 
+## Research Question
+Based on these painpoints and made 2 How Might We questions and combined this into one
+<img width="1230" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/d5ed677c-95d0-4e12-89a7-bc413d786aac">
 
 
 
