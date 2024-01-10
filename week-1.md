@@ -61,8 +61,10 @@ Article summary: Children’s cognitive skills are still developing, so their re
 
 Second article : **8 things to consider when designing for children**.   
 
-<img width="527" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/780be942-d609-49a5-84f2-580764d6e18d">
-<img width="521" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/36e76f93-0b7c-491b-8770-290ed1a23946">
+<img width="984" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/8c1055f6-69fe-49e3-99e1-6abd652b5ba8">
+
+**article link: [https://raw.studio/blog/designing-for-children/](https://raw.studio/blog/designing-for-children/)/** &nbsp;
+
 
 
 
