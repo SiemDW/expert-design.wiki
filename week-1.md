@@ -1,20 +1,20 @@
-My schedule for this week : 
+# Process Week 1
+
+## My schedule for this week : 
 
 
 <img width="757" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/fea7df80-003f-4170-b9e3-f8c635601feb">
 
-
+## Research Clownhouse
 I started this week with the research about the non-profit organisation and their website.
 
-***
->
-**What does their website provide now for children?**
 
-***
+**What does their website provide now for children?** &nbsp;
+
 
 - Clownblogs, blogs about the clown visits/adventures(images, videos + text)
 
-<img width="1226" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/54ee4d35-4265-4d56-9f72-e3852684e957">
+<img width="1226" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/54ee4d35-4265-4d56-9f72-e3852684e957"> &nbsp;
 
 
 
