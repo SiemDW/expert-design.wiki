@@ -65,6 +65,12 @@ Article summary: Children’s cognitive skills are still developing, so their re
 
 **article link: [https://raw.studio/blog/designing-for-children/](https://raw.studio/blog/designing-for-children/)/** &nbsp;
 
+## Painpoints
+
+I compared the found design guidelines with the current website of my non-profit organisation "het clownhuis". 
+
+<img width="693" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/fb6bad5d-7e0f-444e-bf35-707ed4b7324c">
+
 
 
 
