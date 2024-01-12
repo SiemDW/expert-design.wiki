@@ -4,7 +4,9 @@
 
 
 <img width="757" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/fea7df80-003f-4170-b9e3-f8c635601feb">
-<img width="649" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/59c2018e-8c33-42b5-b851-e687e303238b">
+## Analysis briefing + concept
+<img width="635" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/516bd50d-cacf-4330-a256-adf70d9d0aec">
+
 
 
 ## Research Clownhouse
