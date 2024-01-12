@@ -116,7 +116,9 @@ Interactive 3D design allows you to push the boundaries of creativity in how thi
 
 Link of article about the rise of 3D in webdesign: [https://manoj-shu100.medium.com/the-rise-of-3d-graphics-in-web-design-techniques-and-tools-fd5e05ef3084](https://manoj-shu100.medium.com/the-rise-of-3d-graphics-in-web-design-techniques-and-tools-fd5e05ef3084)
 
-**Conclusion of article : **
+
+![image](https://github.com/SiemDW/expert-design/assets/91732357/22b3fe24-68a6-4ceb-abbc-da575aa8e6ba)
+**Conclusion of article :**
 The integration of 3D graphics into web design signifies a significant shift, offering exciting possibilities for immersive storytelling, interactive product experiences, and engaging user interfaces. As technology advances and designers become more proficient, the future promises even more innovative and captivating 3D web experiences. The rise of 3D graphics adds a new dimension to the web, transforming how we interact with digital content.
 
 
