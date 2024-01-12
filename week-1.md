@@ -3,14 +3,23 @@
  My schedule for this week: 
 
 
-<img width="757" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/fea7df80-003f-4170-b9e3-f8c635601feb">
-## Analysis briefing + concept
-<img width="635" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/516bd50d-cacf-4330-a256-adf70d9d0aec">
+<img width="757" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/fea7df80-003f-4170-b9e3-f8c635601feb"> 
+<img width="622" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/f8584bfc-cd63-4e87-9b00-797a4baf7406">
+<img width="1347" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/3f2b3efa-0098-49fd-b16f-e003a8dd6eb7">
+<img width="1168" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/252a9e36-911a-466d-8863-f2d22b407402">
+<img width="1419" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/608019ea-338f-4af3-9ec8-eff5bab5365e">
+
+
 
 
 
 ## Research Clownhouse
 I started this week with the research about the non-profit organisation and their website.
+
+
+The Clown House gives long-term ill children the opportunity to make video calls with clowns or have a clown visit at home. We are convinced of the power of humor in the recovery and/or acceptance of illness.
+
+Goals of Clown house : Bring joy and excitement to the recovery of unwell children through humor and uplifting moments.
 
 
 **What does their website provide now for children?** &nbsp;
@@ -77,8 +86,7 @@ Upon comparing the established design guidelines with the current website of my 
 
 
 ## Research Question
-Based on these painpoints and made 2 How Might We questions and combined this into one
-<img width="1199" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/1ea24509-c70b-49d7-8934-33febfaaaa30">
+<img width="1185" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/797de725-6397-401b-8580-fae1bbb9bf3b">
 
 
 
