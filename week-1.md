@@ -3,7 +3,10 @@
  My schedule for this week: 
 
 
+
 <img width="757" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/fea7df80-003f-4170-b9e3-f8c635601feb"> 
+
+## Process report OLR01-I-1
 <img width="622" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/f8584bfc-cd63-4e87-9b00-797a4baf7406">
 <img width="1347" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/3f2b3efa-0098-49fd-b16f-e003a8dd6eb7">
 <img width="1168" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/252a9e36-911a-466d-8863-f2d22b407402">
@@ -13,7 +16,7 @@
 
 
 
-## Research Clownhouse
+### Research Clownhouse
 I started this week with the research about the non-profit organisation and their website.
 
 
@@ -61,7 +64,7 @@ Extras : Donate page + contact page
 <img width="1524" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/a6d7c5bf-d053-4509-804e-a997a46567b3"> &nbsp;
 <img width="1676" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/9ac5680c-fec4-4ad0-ae6d-9e7298843d4d">&nbsp;
 
-## Research Designing for Kids
+### Research Designing for Kids
 
 I did desk research about designing for kids.  
 ###  First article : **Designing for kids : Cognitive Considerations**.  
@@ -78,17 +81,17 @@ Article summary: Children’s cognitive skills are still developing, so their re
 
 **article link: [https://raw.studio/blog/designing-for-children/](https://raw.studio/blog/designing-for-children/)/** &nbsp;
 
-## Painpoints
+### Painpoints
 
 Upon comparing the established design guidelines with the current website of my non-profit organization, "Het Clownhuis," I identified certain painpoints.
 
 <img width="662" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/4f5c123f-3615-409c-a02f-c65834615565">
 
 
-## Research Question
+### Research Question
 <img width="1185" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/797de725-6397-401b-8580-fae1bbb9bf3b">
 
-## My solution
+### My solution
 **This is the solution i've found for my research question:**  
 Im going to create a 3D interactive clownhouse that kids can enter. They can talk to the clowns and explore different rooms in the house. The blogs and episodes from Clownhouse will still be there but will presented in more exciting and humorous way. The blogs will be presented as fun adventurous stories to read, while the episodes will be presented in a cinema or film room. I will also add the possibility to play minigames or send letters or make art to send to the clown kids can have immediate and spontaneous interaction. The visual design will be made for kids, gonna be child-friendly, exciting and humorous design. The video schedule or appointment management will be done by a big calender that kids can look at. They can ask for a slot on the calender, this will be send to the parent. After the confirmation the slot will be visible booked. With a special code you can enter the video call room in the clownhouse. This solution should fix the painpoints that i have found. You’re extending the concept further by developing a real 3D clownhouse that you can enter with multiple immediate interactions while designed in a child-friendly humuros exciting way.
 
