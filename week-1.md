@@ -5,7 +5,7 @@
 
 
 <img width="757" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/fea7df80-003f-4170-b9e3-f8c635601feb"> 
-see schedule for next week in "Process week 2" and "Process week 3"
+see schedule for next week in "week 2" and "week 3"
 ## Process report OLR01-I-1
 <img width="622" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/f8584bfc-cd63-4e87-9b00-797a4baf7406">
 <img width="1347" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/3f2b3efa-0098-49fd-b16f-e003a8dd6eb7">
