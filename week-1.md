@@ -4,8 +4,9 @@
 
 
 
-<img width="757" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/fea7df80-003f-4170-b9e3-f8c635601feb"> 
-see schedule for next week in "week 2" and "week 3"
+<img width="757" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/fea7df80-003f-4170-b9e3-f8c635601feb">  &nbsp;
+ 
+  see schedule for next week in "week 2" and "week 3"  
 ## Process report OLR01-I-1
 <img width="622" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/f8584bfc-cd63-4e87-9b00-797a4baf7406">
 <img width="1347" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/3f2b3efa-0098-49fd-b16f-e003a8dd6eb7">
@@ -94,4 +95,28 @@ Upon comparing the established design guidelines with the current website of my 
 ### My solution
 **This is the solution i've found for my research question:**  
 Im going to create a 3D interactive clownhouse that kids can enter. They can talk to the clowns and explore different rooms in the house. The blogs and episodes from Clownhouse will still be there but will presented in more exciting and humorous way. The blogs will be presented as fun adventurous stories to read, while the episodes will be presented in a cinema or film room. I will also add the possibility to play minigames or send letters or make art to send to the clown kids can have immediate and spontaneous interaction. The visual design will be made for kids, gonna be child-friendly, exciting and humorous design. The video schedule or appointment management will be done by a big calender that kids can look at. They can ask for a slot on the calender, this will be send to the parent. After the confirmation the slot will be visible booked. With a special code you can enter the video call room in the clownhouse. This solution should fix the painpoints that i have found. You’re extending the concept further by developing a real 3D clownhouse that you can enter with multiple immediate interactions while designed in a child-friendly humuros exciting way.
+
+
+## Process report OLR07-I-1
+
+**Exciting 3D Design Tech:**
+Interactive 3D design is a super cool technology gaining popularity worldwide. Staying in the loop with this trend means you know the latest advancements, keeping your interactive designs fun and cutting-edge.
+
+**Used Everywhere:**
+Interactive 3D design isn't just for one thing; it's used in various areas globally, like gaming, education, and healthcare. By using interactive 3D design, you join a global community that appreciates your creative work and sees its potential in different fields.
+
+**Works in Different Jobs:**
+Knowing about interactive 3D design means understanding how it's used in various jobs worldwide. This makes your skills versatile, knowing how to create engaging and interactive experiences for different purposes.
+
+**Creative and Fun Interactions:**
+Incorporating interactive 3D design into your work makes experiences more interesting for people. This aligns with what everyone expects from design nowadays—making things visually appealing and engaging with interactive elements.
+
+**Innovative Design:**
+Interactive 3D design allows you to push the boundaries of creativity in how things look and how users interact with them. Embracing this technology shows that you enjoy trying new things and are at the forefront of interactive design trends.
+
+Link of article about the rise of 3D in webdesign: [https://manoj-shu100.medium.com/the-rise-of-3d-graphics-in-web-design-techniques-and-tools-fd5e05ef3084](https://manoj-shu100.medium.com/the-rise-of-3d-graphics-in-web-design-techniques-and-tools-fd5e05ef3084)
+
+**Conclusion of article : **
+The integration of 3D graphics into web design signifies a significant shift, offering exciting possibilities for immersive storytelling, interactive product experiences, and engaging user interfaces. As technology advances and designers become more proficient, the future promises even more innovative and captivating 3D web experiences. The rise of 3D graphics adds a new dimension to the web, transforming how we interact with digital content.
+
 
