@@ -129,5 +129,15 @@ After I conceptualized the idea for the clownhouse and began collecting referenc
 
 
 
+## Sketching + Blockout
+Following the reference gathering, I started sketching my house. After spending a good amount of time on the sketches, I chose to kick off my blockout using one of these sketches.
+
+I really liked how the top part of the house was much larger than the bottom. It makes it humorous and unique! 
+
+<img width="319" alt="Screenshot 2024-01-19 at 14 53 55" src="https://github.com/SiemDW/expert-design/assets/91732357/44367ec8-c2f3-43fe-ace0-f70cf33146d2">
+
+
+
+
 
 
