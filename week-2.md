@@ -11,6 +11,12 @@ After the blockout, I looked for the most interesting camera angle that i would 
 
 After i found the angle I started the modeling process. 
 
+<img width="377" alt="Screenshot 2024-01-14 at 14 00 32" src="https://github.com/SiemDW/expert-design/assets/91732357/f06a7a00-afbb-4a2c-bb66-044b9f642972">
+
+<img width="590" alt="Screenshot 2024-01-14 at 13 58 27" src="https://github.com/SiemDW/expert-design/assets/91732357/8932347c-9042-4594-976d-b692a79a733a">
+
+<img width="678" alt="Screenshot 2024-01-15 at 02 07 29" src="https://github.com/SiemDW/expert-design/assets/91732357/c6862cb3-aa06-41e0-b632-bd0ddbe9711b">
+
 
  page I started modeling the car. I added, tweaked and deleted some parts untill i was happy. 
 
