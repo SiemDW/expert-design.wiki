@@ -1,9 +1,11 @@
+# Process Week 2
+
 My schedule for this week:
 
 <img width="757" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/9f0ca280-29e6-41da-89c6-c12c90f4fb6d">
 
 
-
+### Modeling clownhouse + environment
 After the blockout, I looked for the most interesting camera angle that i would use for the outside shot.
 
 <img width="738" alt="Screenshot 2024-01-13 at 00 13 20" src="https://github.com/SiemDW/expert-design/assets/91732357/2a5c3b07-4860-44bf-840f-94bcebad9bd1">
@@ -28,7 +30,7 @@ This should be the end model result for the home page. At the right side you hav
 
 <img width="1005" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/68b94cb6-24ef-4f76-bbcc-fe530c8f5a4f">
 
-
+### Modeling clown character
 Before I began modeling the inside of the clownhouse, I first created the clown character. This clown will help guide children as they explore the different parts of the website. I searched for the typical outfit that the owner of Het clownhouse wears when she's visiting children as a clown. 
 <img width="1210" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/eec57ec4-bcf3-4bcc-b50b-725a183331d2">
 
@@ -36,16 +38,14 @@ I opted to make the clown's facial features more exaggerated while keeping the c
 
 <img width="709" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/ee38c72c-7780-49f8-84eb-552210cb9b04">
 
-
-Consult with Klaus : wednesday 17jan
-
+### Consult with Klaus 17/01
 
 Feedback : 
   - Try to always update your blog at the end of the day
   - Would be better if you could look around and explore inside the clownhouse. More interactive for the kids
   - Research other sites that do this
 
-
+### Research panoramic view sites
 Other sites that use this interactive panoramic view: 
 
 
@@ -60,7 +60,7 @@ Other sites that use this interactive panoramic view:
 [https://whitewood.3dweblab.com/](https://whitewood.3dweblab.com/)
 <img width="1680" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/97e6d773-34dc-4916-a1a1-e041f22e1aff">
 
-
+### Modeling inside clownhouse
 I decided to do something similar as these website. I want to also work with certain clickable points that give you more information and will bring you to a specific view in the site. 
 Incorporating this feature will advance my concept and elevate the interactive experience for children. I'll ensure that all clickable points remain clear and easily understandable.
 
