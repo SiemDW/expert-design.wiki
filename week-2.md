@@ -37,6 +37,15 @@ I opted to make the clown's facial features more exaggerated while keeping the c
 <img width="709" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/ee38c72c-7780-49f8-84eb-552210cb9b04">
 
 
+Consult with Klaus : wednesday 17jan
+
+
+Feedback : 
+  - Try to always update your blog at the end of the day
+  - Would be better if you could look around and explore inside the clownhouse. More interactive for the kids
+  - Research other sites that do this
+
+
 
 
 
