@@ -23,6 +23,8 @@ This process ended up taking more time than I thought. To manage it better, I ch
 
 
 <img width="717" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/e70e40b8-a7d7-4130-86a7-8b9e976d1468">
+
 This should be the end model result for the home page. At the right side you have space available for CTA buttons.
+
 <img width="1005" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/68b94cb6-24ef-4f76-bbcc-fe530c8f5a4f">
 
