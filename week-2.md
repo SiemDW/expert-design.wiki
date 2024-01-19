@@ -10,6 +10,7 @@ After the blockout, I looked for the most interesting camera angle that i would 
 <img width="825" alt="Screenshot 2024-01-12 at 23 06 35" src="https://github.com/SiemDW/expert-design/assets/91732357/c1cc5570-8e52-4557-9aee-6b6c10f6ba52">
 
 After i found the angle I started the modeling process. I added, tweaked and deleted parts untill i was happy with the endresult! 
+When i was finished with the model of the house and modeled the environment (clouds + land).
 This process ended up taking more time than I thought. To manage it better, I chose to start by modeling the inside of the house since modeling usually takes up the most time and wait for the texturing phase till everything was modeled. 
 
 <img width="377" alt="Screenshot 2024-01-14 at 14 00 32" src="https://github.com/SiemDW/expert-design/assets/91732357/f06a7a00-afbb-4a2c-bb66-044b9f642972">
@@ -20,5 +21,7 @@ This process ended up taking more time than I thought. To manage it better, I ch
 
 
 
-This was the final result : 
+
 <img width="717" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/e70e40b8-a7d7-4130-86a7-8b9e976d1468">
+<img width="1005" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/68b94cb6-24ef-4f76-bbcc-fe530c8f5a4f">
+
