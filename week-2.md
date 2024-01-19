@@ -71,6 +71,8 @@ I began by sketching out all the elements I wanted in the room and where I would
 
 <img width="1003" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/24842e89-382a-46b0-a7f6-7bd6a1b7b187">
 
+I placed for every clickable point a camera so I could figure what the user should see when he clicked a specific object inside the room. 
+
 <img width="1044" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/25bd1341-867e-475f-9735-a673f456c084">
 
 
