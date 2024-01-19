@@ -46,6 +46,27 @@ Feedback :
   - Research other sites that do this
 
 
+Other sites that use this interactive panoramic view: 
+
+
+[https://choochooworld.com/?DATA=DFFBHFIJB/0/D](https://choochooworld.com/?DATA=DFFBHFIJB/0/D)
+<img width="1420" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/c7025abc-2c96-47a3-b2fb-007a68dfadd9">
+
+
+[https://mont-saint-michel-3d.website](https://mont-saint-michel-3d.website/interactive)
+<img width="1418" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/a1a51bf4-0213-4a8b-bc05-070806c09b40">
+
+
+[https://whitewood.3dweblab.com/](https://whitewood.3dweblab.com/)
+<img width="1680" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/97e6d773-34dc-4916-a1a1-e041f22e1aff">
+
+
+
+
+
+
+
+
 
 
 
