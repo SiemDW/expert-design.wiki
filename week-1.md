@@ -121,7 +121,7 @@ Link of article about the rise of 3D in webdesign: [https://manoj-shu100.medium.
 **Conclusion of article :**
 The integration of 3D graphics into web design signifies a significant shift, offering exciting possibilities for immersive storytelling, interactive product experiences, and engaging user interfaces. As technology advances and designers become more proficient, the future promises even more innovative and captivating 3D web experiences. The rise of 3D graphics adds a new dimension to the web, transforming how we interact with digital content.
 
-##Process report OLR03-I-1 
+## Process report OLR03-I-1 (gathering reference, sketching, blockout, modeling etc...)
 ### Gathering references and inspiration
 After I conceptualized the idea for the clownhouse and began collecting references using Pureref. Instead of opting for a conventional house, I decided on a unique and humorous approach by choosing a house on wheels. Pinterest became my go-to platform, where I  gathered a diverse range of inspirations, including clown attributes and intriguing shapes of both houses and carriages.
 
