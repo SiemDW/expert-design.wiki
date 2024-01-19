@@ -133,9 +133,13 @@ After I conceptualized the idea for the clownhouse and began collecting referenc
 Following the reference gathering, I started sketching my house. After spending a good amount of time on the sketches, I chose to kick off my blockout using one of these sketches.
 
 I really liked how the top part of the house was much larger than the bottom. It makes it humorous and unique! 
-I got the basic shape I wanted, so I thought it was time to start with the blockout. I'll keep the main shape but might tweak and add things in 3D to see what looks good. Checking it out in 3D seemed like the best way to go.
+I got the basic shape I wanted, so I thought it was time to start with the blockout. I'll keep the main shape but might tweak and add things in 3D to see what looks good. Checking it out in 3D seemed like the best way to go. I added and changed some shapes in my blockout till i was satisfied.
 
 <img width="319" alt="Screenshot 2024-01-19 at 14 53 55" src="https://github.com/SiemDW/expert-design/assets/91732357/44367ec8-c2f3-43fe-ace0-f70cf33146d2">
+<img width="938" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/6c03afd3-2ce0-47dc-98aa-cf3d78a7c250">
+<img width="410" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/9570c7a1-55fa-4445-8e2c-9f6c38391281">
+
+
 
 
 
