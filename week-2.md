@@ -45,8 +45,8 @@ Feedback :
   - Would be better if you could look around and explore inside the clownhouse. More interactive for the kids
   - Research other sites that do this
 
-## Process Report OLR04-I-1
-### Research panoramic view sites
+## Process Report OLR04-I-1 + Process Report OLR05-I-2
+### Research 3D panoramic view sites
 Other sites that use this interactive panoramic view: 
 
 
