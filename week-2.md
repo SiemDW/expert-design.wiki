@@ -30,9 +30,8 @@ This should be the end model result for the home page. At the right side you hav
 
 
 Before I began modeling the inside of the clownhouse, I first created the clown character. This clown will help guide children as they explore the different parts of the website. I searched for the typical outfit that the owner of Het clownhouse wears when she's visiting children as a clown. 
+<img width="1210" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/eec57ec4-bcf3-4bcc-b50b-725a183331d2">
 
-![image](https://github.com/SiemDW/expert-design/assets/91732357/7649ef50-ba78-4d5e-b6f3-6e5d583858c9)
-![image](https://github.com/SiemDW/expert-design/assets/91732357/a52b4df8-d05c-439e-9cd9-2306b167db7f)
 
 
 
