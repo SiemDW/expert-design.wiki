@@ -66,7 +66,9 @@ Incorporating this feature will advance my concept and elevate the interactive e
 
 ### Modeling inside clownhouse
 
-I first made a sketch about everything that should be in the room and where i would put all the clickable points. 
+
+I began by sketching out all the elements I wanted in the room and where I would position the clickable points. It was crucial to ensure that the clickable points were clear and not too closely placed. Once satisfied with the sketch, I proceeded to model the interior of the room.
+
 <img width="1003" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/24842e89-382a-46b0-a7f6-7bd6a1b7b187">
 
 <img width="1044" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/25bd1341-867e-475f-9735-a673f456c084">
