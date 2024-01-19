@@ -60,11 +60,13 @@ Other sites that use this interactive panoramic view:
 [https://whitewood.3dweblab.com/](https://whitewood.3dweblab.com/)
 <img width="1680" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/97e6d773-34dc-4916-a1a1-e041f22e1aff">
 
-### Modeling inside clownhouse
+
 I decided to do something similar as these website. I want to also work with certain clickable points that give you more information and will bring you to a specific view in the site. 
 Incorporating this feature will advance my concept and elevate the interactive experience for children. I'll ensure that all clickable points remain clear and easily understandable.
 
+### Modeling inside clownhouse
 
+I first made a sketch about everything that should be in the room and where i would put all the clickable points. 
 <img width="1003" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/24842e89-382a-46b0-a7f6-7bd6a1b7b187">
 
 <img width="1044" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/25bd1341-867e-475f-9735-a673f456c084">
