@@ -61,7 +61,8 @@ Other sites that use this interactive panoramic view:
 <img width="1680" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/97e6d773-34dc-4916-a1a1-e041f22e1aff">
 
 
-I decided to do something similar as these website. I want to also work with certain clickable point that give you more information and will bring you to a specific view in the site.
+I decided to do something similar as these website. I want to also work with certain clickable points that give you more information and will bring you to a specific view in the site. 
+Incorporating this feature will advance my concept and elevate the interactive experience for children. I'll ensure that all clickable points remain clear and easily understandable.
 
 
 
