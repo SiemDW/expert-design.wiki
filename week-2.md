@@ -100,5 +100,28 @@ I was convinced of the white wood together with the clown red body for the car s
 
 
 
+### Texturing clown character
+
+I primarily selected colors for the clown character based on the colors featured in the actual attire/costume worn by the real individual as a clown.
+
+<img width="738" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/1ce59528-9ea6-4521-8f98-8cc3c14a01a1">
+
+### Texturing inside
+I extended the color palette to the interior of my clown car, with red as the primary color
+<img width="740" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/2e18a4c2-d838-42b1-89f5-2d47f98a9d7b">
+
+
+### Animations
+At the last day of this week 2, I made all the animation that i was going to use.
+The clowncar needed to ride in on the hill as an intro and the objects attached to the car should move in a realistic way.
+![image](https://github.com/SiemDW/expert-design/assets/91732357/826a3de9-a681-47a0-80c0-7091047446cb)
+In the inside of the car I made also some minor animations. With these things done I ended my week 2!
+
+
+
+
+
+
+
 
 
