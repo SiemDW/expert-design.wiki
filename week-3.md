@@ -30,6 +30,8 @@ My initial idea was a 360 degrees render but that wasnt enough for Klaus and he 
 
 ## Process Report OLR03-I-3 
 ### Rendering + Designing webcontent
+
+Figma link : [https://www.figma.com/file/hXvUWGgrc3iDSdKjxXLhoo/Clownhuis-design?type=design&node-id=0%3A1&mode=design&t=PqcbY4iuiy5aWCag-1](https://www.figma.com/file/hXvUWGgrc3iDSdKjxXLhoo/Clownhuis-design?type=design&node-id=0%3A1&mode=design&t=PqcbY4iuiy5aWCag-1)
 With that completed, it was time to render all the shots. Knowing that rendering the walking simulation, consisting of approximately 500 frames in cycles, would take quite a while, I generated some low-quality shots for the web pages/web design. This allowed me to begin implementing all the content from their website into the room in the meantime.
 
 
