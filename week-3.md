@@ -17,7 +17,7 @@ Getting the right lighting inside the clown car was tough—I wanted to avoid ma
 
 <img width="779" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/4e19c478-5c06-467c-a348-ce7501b26660">
 
-With the lightning being done, it was time to gather all the shots.
+With the lighting finalized, it was time to gather all the shots and renders but first time for my weekly consult with Klaus.
 
 
 
