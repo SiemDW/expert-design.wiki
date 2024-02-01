@@ -91,9 +91,12 @@ Beginning with the car, I didn't have a predefined color pattern in mind. To exp
 <img width="786" alt="Screenshot 2024-01-20 at 15 52 29" src="https://github.com/SiemDW/expert-design/assets/91732357/d007df72-a97d-453f-ae25-9b70f0561bd1">
 <img width="770" alt="Screenshot 2024-01-20 at 18 01 42" src="https://github.com/SiemDW/expert-design/assets/91732357/0997fdff-bcfc-4934-a396-e5c62c0c8eb0">
 
+I was convinced of the white wood together with the clown red body for the car so I tweaked some colors here and there till i was happy.
+
+<img width="512" alt="Screenshot 2024-01-20 at 18 24 25" src="https://github.com/SiemDW/expert-design/assets/91732357/8d60471e-319e-402b-b30a-21ac8ddec99f">
 
 
-
+<img width="639" alt="Screenshot 2024-01-20 at 19 49 47" src="https://github.com/SiemDW/expert-design/assets/91732357/31c1510c-62c5-4d1c-a2a3-42d9dc70d370">
 
 
 
