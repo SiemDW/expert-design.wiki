@@ -28,7 +28,7 @@ My initial idea was a 360 degrees render but that wasnt enough for Klaus and he 
 
 <img width="1028" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/6a216685-0eca-466e-ab4a-a7e6c7e2836b">
 
-
+## Process Report OLR03-I-3 
 ### Rendering + Designing webcontent
 With that completed, it was time to render all the shots. Knowing that rendering the walking simulation, consisting of approximately 500 frames in cycles, would take quite a while, I generated some low-quality shots for the web pages/web design. This allowed me to begin implementing all the content from their website into the room in the meantime.
 
