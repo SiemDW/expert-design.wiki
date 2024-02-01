@@ -69,6 +69,14 @@ At the beginning, I produced an introduction/promo movie, but after receiving fe
 This is the link of endresult: 
 [ https://youtu.be/BY-km-WrmFc]( https://youtu.be/BY-km-WrmFc)
 
+## Process Report OLR06-I-3
+(Unfortunately, due to the challenges encountered during the video remake, I couldn't allocate time to create social media posts and marketing  to communicate the project externally)
+
+
+
+
+
+
 
 
 
