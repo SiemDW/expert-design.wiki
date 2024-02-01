@@ -88,8 +88,9 @@ Beginning with the car, I didn't have a predefined color pattern in mind. To exp
 <img width="546" alt="Screenshot 2024-01-20 at 16 15 40" src="https://github.com/SiemDW/expert-design/assets/91732357/e15f1cb5-c3fb-4cbf-8d96-6540d0c42923">
 <img width="572" alt="Screenshot 2024-01-20 at 16 40 15" src="https://github.com/SiemDW/expert-design/assets/91732357/ace709a2-8833-4774-a956-9d5b5ffdfdfd">
 
+<img width="786" alt="Screenshot 2024-01-20 at 15 52 29" src="https://github.com/SiemDW/expert-design/assets/91732357/d007df72-a97d-453f-ae25-9b70f0561bd1">
+<img width="770" alt="Screenshot 2024-01-20 at 18 01 42" src="https://github.com/SiemDW/expert-design/assets/91732357/0997fdff-bcfc-4934-a396-e5c62c0c8eb0">
 
-<img width="546" alt="Screenshot 2024-01-20 at 16 15 40" src="https://github.com/SiemDW/expert-design/assets/91732357/3fd6ad03-ea44-4017-82d9-4575ebf7b0df">
 
 
 
