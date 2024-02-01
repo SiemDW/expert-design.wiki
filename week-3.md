@@ -29,5 +29,36 @@ My initial idea was a 360 degrees render but that wasnt enough for Klaus and he 
 <img width="1028" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/6a216685-0eca-466e-ab4a-a7e6c7e2836b">
 
 
+### Rendering + Designing webcontent
+With that completed, it was time to render all the shots. Knowing that rendering the walking simulation, consisting of approximately 500 frames in cycles, would take quite a while, I generated some low-quality shots for the web pages/web design. This allowed me to begin implementing all the content from their website into the room in the meantime.
+
+
+<img width="1171" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/7e43a2ec-cae9-4bc3-bd60-4971430ac35a">
+
+Here some examples of the process of some pages in my site: 
+
+Home page/ Intro page
+<img width="1099" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/5b8667a9-4cfb-4a34-abbb-d4be74aa7dab">
+
+Introduction page
+<img width="865" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/7e19d290-183d-4afb-a3d7-76ecb823cec7">
+
+Overview room 
+<img width="788" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/20f7786d-c505-47d9-8672-9a559fe5d7d2">
+
+Kinderkunst page
+<img width="1008" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/c6d558e5-af0a-4e2f-889e-06305b2261f2">
+
+Kalender page
+<img width="800" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/dfb93d0d-fed7-4243-9fbf-aede9e5cc2ba">
+
+WIE zijn wij page
+<img width="982" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/bc7be6a0-b14f-4a81-b63c-01f7814b7092">
+
+
+
+
+
+
 
 
