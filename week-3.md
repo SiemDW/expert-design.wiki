@@ -63,7 +63,11 @@ This turned out to be quite a challenge. Integrating text seamlessly with live c
 <img width="559" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/79b2afb9-0216-418c-860a-05e4ba3c3e04">
 
 
-At the beginning, I produced an introduction/promo movie, but after receiving feedback from others, it became evident that the pace was too fast. Consequently, I made a big change, slowing down the transitions as per Klaus's suggestion. In this iteration, I carefully crafted a more deliberate walk video, ensuring each part of the room received clear attention.
+At the beginning, I produced an introduction/promo movie, but after receiving feedback from others, it became evident that the pace was too fast. Consequently, 
+This was the fast version of the video : [ https://youtu.be/--JRGmpU9Pk]( https://youtu.be/--JRGmpU9Pk)
+
+
+I made a big change, slowing down the transitions as per Klaus's suggestion. In this iteration, I carefully crafted a more deliberate walk video, ensuring each part of the room received clear attention.
 <img width="1670" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/12ff22c4-3f68-4326-854f-8fd81abcf506">
 
 This is the link of endresult: 
