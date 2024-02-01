@@ -20,6 +20,14 @@ Getting the right lighting inside the clown car was tough—I wanted to avoid ma
 With the lighting finalized, it was time to gather all the shots and renders but first time for my weekly consult with Klaus.
 
 
+### Consult with Klaus 24/01
+
+
+Feeling a bit fatigued due to my intense work schedule and limited sleep, I didn't appear particularly refreshed to Klaus, who expressed concern. Additionally, the challenge lay in figuring out how to showcase all the angles from the inside, as the project aimed to provide a free-roam 3D experience allowing users to walk and rotate within the room. 
+My initial idea was a 360 degrees render but that wasnt enough for Klaus and he urged me to look for another solution so I decided to use Blender's Walk navigation function, enabling me to control the camera with the arrow keys and create a first-person view of walking through the room. I had to finetune all the keyframes. To enhance realism, I aimed for a more authentic feel in the simulation, ensuring that the camera movements weren't overly smooth.
+
+<img width="1028" alt="image" src="https://github.com/SiemDW/expert-design/assets/91732357/6a216685-0eca-466e-ab4a-a7e6c7e2836b">
+
 
 
 
